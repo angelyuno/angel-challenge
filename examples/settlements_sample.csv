@@ -1,0 +1,6 @@
+processor_reference,processor,gross_amount,net_amount,currency,settlement_date,fee_type,fee_amount
+PROC-001,stripe,100.00,97.00,USD,2024-02-22,PROCESSING,3.00
+PROC-002,stripe,200.50,194.49,USD,2024-02-23,PROCESSING,6.01
+PROC-003,stripe,1500.00,1455.00,MXN,2024-02-24,PROCESSING,30.00
+PROC-003,stripe,1500.00,1455.00,MXN,2024-02-24,INTERCHANGE,15.00
+PROC-005,adyen,300.75,291.73,BRL,2024-02-26,PROCESSING,9.02
