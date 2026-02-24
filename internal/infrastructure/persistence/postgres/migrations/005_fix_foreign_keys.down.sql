@@ -1,0 +1,1 @@
+-- This migration is a fix, rollback not needed as initial state was incorrect
